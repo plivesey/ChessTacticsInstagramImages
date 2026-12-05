@@ -1,0 +1,25 @@
+{
+ "status": "ready",
+ "date": "2026-12-05",
+ "video_url": "https://raw.githubusercontent.com/plivesey/ChessTacticsInstagramImages/main/weekly_videos/totw_2026-12-05.mp4",
+ "caption": "♟️ TACTIC OF THE WEEK: Aravindh vs Bacrot\n\nWhite to move and win! Pause the video and find it before the solution plays.\n\nPlayed Nov 28 at the 5th International President Cup Uzbekistan 2026.\n\nWant more? Download Chess Tactics & Lessons from the Apple App Store for unlimited free tactics → link in bio\n\n#chess #chesstactics #tacticoftheweek #chesspuzzle #chessplayer #chesstraining #learnchess #chesslovers\n\n🎵 Music: Raising Me Higher by Ahjay Stelino → https://mixkit.co/free-stock-music/raising-me-higher-34/",
+ "winner": "Aravindh, Chithambaram VR.",
+ "loser": "Bacrot, Etienne",
+ "winner_color": "white",
+ "fen": "8/k7/3K4/3N4/8/1R6/8/3r4 w - - 67 118",
+ "start_ply": 234,
+ "solution_uci": [
+  "d6c7",
+  "d5c3"
+ ],
+ "solution_san": [
+  "Kc7",
+  "Nc3"
+ ],
+ "tactic_length": 2,
+ "game_url": "https://lichess.org/broadcast/5th-international-president-cup-uzbekistan-2026-masters/round-1/NlinOMmu/H5zXFZi7",
+ "event": "5th International President Cup Uzbekistan 2026",
+ "game_date": "2026.11.28",
+ "games_analyzed": 50,
+ "created": "2026-12-05 14:09:24 UTC"
+}
