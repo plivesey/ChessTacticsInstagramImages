@@ -1,0 +1,25 @@
+{
+ "status": "ready",
+ "date": "2026-12-12",
+ "video_url": "https://raw.githubusercontent.com/plivesey/ChessTacticsInstagramImages/main/weekly_videos/totw_2026-12-12.mp4",
+ "caption": "♟️ TACTIC OF THE WEEK: Carlsen vs Woodward\n\nWhite to move and win! Pause the video and find it before the solution plays.\n\nPlayed Dec 6 at the 16th LCC Super Rapid 2026.\n\nWant more? Download Chess Tactics & Lessons from the Apple App Store for unlimited free tactics → link in bio\n\n#chess #chesstactics #tacticoftheweek #chesspuzzle #chessplayer #chesstraining #learnchess #chesslovers\n\n🎵 Music: Beautiful Dreamer by Toberton → https://open.spotify.com/track/1ZP8WV93hfgJIlVD15QAFr",
+ "winner": "Carlsen,M",
+ "loser": "Woodward,Andy",
+ "winner_color": "white",
+ "fen": "5r1k/1bp2qbp/1p4p1/p7/P6P/1PnQ1BP1/1B1N1P2/3R2K1 w - - 0 26",
+ "start_ply": 50,
+ "solution_uci": [
+  "b2c3",
+  "d2f3"
+ ],
+ "solution_san": [
+  "Bxc3",
+  "Nxf3"
+ ],
+ "tactic_length": 2,
+ "game_url": "London ENG",
+ "event": "16th LCC Super Rapid 2026",
+ "game_date": "2026.12.06",
+ "games_analyzed": 100,
+ "created": "2026-12-12 14:18:24 UTC"
+}
