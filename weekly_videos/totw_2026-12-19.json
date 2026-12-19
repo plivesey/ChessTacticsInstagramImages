@@ -1,0 +1,29 @@
+{
+ "status": "ready",
+ "date": "2026-12-19",
+ "video_url": "https://raw.githubusercontent.com/plivesey/ChessTacticsInstagramImages/main/weekly_videos/totw_2026-12-19.mp4",
+ "caption": "♟️ TACTIC OF THE WEEK: Niemann vs Suleymanli\n\nWhite to move and win! Pause the video and find it before the solution plays.\n\nPlayed Dec 19 at the Vugar Gashimov Memorial 2026.\n\nWant more? Download Chess Tactics & Lessons from the Apple App Store for unlimited free tactics → link in bio\n\n#chess #chesstactics #tacticoftheweek #chesspuzzle #chessplayer #chesstraining #learnchess #chesslovers\n\n🎵 Music: Blackbird by Toberton → https://open.spotify.com/track/17Fy3U9aF8yQtvN7welMB5",
+ "winner": "Niemann, Hans Moke",
+ "loser": "Suleymanli, Aydin",
+ "winner_color": "white",
+ "fen": "7k/1p4p1/2pR3p/p1Q1n2q/P3P3/6r1/1Pn1NPKP/8 w - - 0 30",
+ "start_ply": 58,
+ "solution_uci": [
+  "e2g3",
+  "g2f1",
+  "d6d8",
+  "c5f5"
+ ],
+ "solution_san": [
+  "Nxg3",
+  "Kf1",
+  "Rd8+",
+  "Qf5+"
+ ],
+ "tactic_length": 4,
+ "game_url": "https://lichess.org/broadcast/vugar-gashimov-memorial-2026-rapid/round-1/F5N1S72W/iMpsP1s9",
+ "event": "Vugar Gashimov Memorial 2026",
+ "game_date": "2026.12.19",
+ "games_analyzed": 18,
+ "created": "2026-12-19 14:10:21 UTC"
+}
