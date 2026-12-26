@@ -1,0 +1,29 @@
+{
+ "status": "ready",
+ "date": "2026-12-26",
+ "video_url": "https://raw.githubusercontent.com/plivesey/ChessTacticsInstagramImages/main/weekly_videos/totw_2026-12-26.mp4",
+ "caption": "♟️ TACTIC OF THE WEEK: Sindarov vs Firouzja\n\nBlack to move and win! Pause the video and find it before the solution plays.\n\nPlayed Dec 21 on Chess.com.\n\nWant more? Download Chess Tactics & Lessons from the Apple App Store for unlimited free tactics → link in bio\n\n#chess #chesstactics #tacticoftheweek #chesspuzzle #chessplayer #chesstraining #learnchess #chesslovers\n\n🎵 Music: Driving Ambition by Ahjay Stelino → https://mixkit.co/free-stock-music/driving-ambition-32/",
+ "winner": "Sindarov,Javokhir",
+ "loser": "Firouzja,Alireza",
+ "winner_color": "black",
+ "fen": "4kb2/p4pp1/2b2P2/6p1/2Q5/N1P5/PP3Pnq/R1B2K2 b - - 1 22",
+ "start_ply": 43,
+ "solution_uci": [
+  "h2h1",
+  "h1e1",
+  "e1d1",
+  "g2e1"
+ ],
+ "solution_san": [
+  "Qh1+",
+  "Qe1+",
+  "Qd1+",
+  "Ne1+"
+ ],
+ "tactic_length": 4,
+ "game_url": "chess.com INT",
+ "event": "Chess.com",
+ "game_date": "2026.12.21",
+ "games_analyzed": 11,
+ "created": "2026-12-26 13:50:37 UTC"
+}
