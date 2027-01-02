@@ -1,0 +1,27 @@
+{
+ "status": "ready",
+ "date": "2027-01-02",
+ "video_url": "https://raw.githubusercontent.com/plivesey/ChessTacticsInstagramImages/main/weekly_videos/totw_2027-01-02.mp4",
+ "caption": "♟️ TACTIC OF THE WEEK: Erigaisi vs Aravindh\n\nWhite to move and win! Pause the video and find it before the solution plays.\n\nPlayed Dec 27 at the World Rapid 2026.\n\nWant more? Download Chess Tactics & Lessons from the Apple App Store for unlimited free tactics → link in bio\n\n#chess #chesstactics #tacticoftheweek #chesspuzzle #chessplayer #chesstraining #learnchess #chesslovers\n\n🎵 Music: Gimme That Groove by Michael Ramir C. → https://mixkit.co/free-stock-music/gimme-that-groove-872/",
+ "winner": "Erigaisi,Arjun",
+ "loser": "Aravindh,Chithambaram VR.",
+ "winner_color": "white",
+ "fen": "8/3R4/1r5p/1N3P1P/6P1/1p6/k1bK4/8 w - - 2 64",
+ "start_ply": 126,
+ "solution_uci": [
+  "b5c3",
+  "d7a7",
+  "c3d5"
+ ],
+ "solution_san": [
+  "Nc3+",
+  "Ra7+",
+  "Nd5+"
+ ],
+ "tactic_length": 3,
+ "game_url": "Istanbul TUR",
+ "event": "World Rapid 2026",
+ "game_date": "2026.12.27",
+ "games_analyzed": 55,
+ "created": "2027-01-02 13:54:18 UTC"
+}
